@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 170" role="img" aria-labelledby="title desc">
+  <title id="title">OTN Engineering</title>
+  <desc id="desc">Logo mark and company name for OTN Engineering</desc>
+  <rect width="520" height="170" fill="none"/>
+  <g transform="translate(6 6)">
+    <rect x="0" y="0" width="150" height="150" fill="#fff" stroke="#1f1f1f" stroke-width="13"/>
+    <circle cx="47" cy="69" r="25" fill="#ee0b16"/>
+    <rect x="88" y="41" width="30" height="109" fill="#1f1f1f"/>
+    <polygon points="118,84 150,150 118,150" fill="#ee0b16"/>
+    <rect x="137" y="84" width="21" height="66" fill="#1f1f1f"/>
+  </g>
+  <g fill="#1f1f1f" font-family="Arial, Helvetica, sans-serif">
+    <text x="193" y="88" font-size="64" font-weight="800" letter-spacing="0">OTN</text>
+    <text x="195" y="132" font-size="29" font-weight="400" letter-spacing="0">ENGINEERING</text>
+  </g>
+</svg>
